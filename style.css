@@ -1,0 +1,85 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+body{
+    background-color: rgba(128, 128, 128, 0.445);
+
+}
+.container{
+    background-color: rgba(100, 148, 237, 0.68);
+    border: 1px solid black;
+    height: 80vh;
+    width: 80vw;
+    font-size: 20px;
+    margin: 50px auto;
+    padding: 20px;
+}
+h1{
+    border: 1px solid black;
+    background-color: rgba(245, 245, 220, 0.743);
+    padding: 5px;
+    color: blue;
+    width: 60vw;
+    margin: auto;
+    font-size: 70px;
+    text-align: center;
+}
+.buttons{
+    
+    margin-left: 300px;
+
+
+}
+.buttons .btn{
+    font-size: 150px;
+    margin: 30px;
+    cursor: pointer;
+    background-color: rgb(73, 33, 194);
+    border: none;
+    border-radius: 10px;
+    /* border: 1px solid black; */
+    
+    
+}
+.buttons .btn:hover{
+    
+    font-size: 148px;
+}
+#result{
+    border: 1px solid black;
+    background-color: rgba(245, 245, 220, 0.743);
+    padding: 5px;
+    color: rgb(5, 5, 46);
+    width: 40vw;
+    margin: auto;
+    font-size: 40px;
+}
+#totalscore{
+    /* border: 1px solid black; */
+    background-color: rgba(245, 245, 220, 0.743);
+    padding: 5px;
+    color: rgb(5, 5, 46);
+   max-width: 60vw;
+    margin: 30px auto;
+    font-size: 40px;
+    font-weight: 900;
+    text-align: center;
+}
+#result span{
+    margin: 50px;
+
+
+}
+p{
+      font-size: 1.7rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 0.5rem;
+
+}
+
+
+
